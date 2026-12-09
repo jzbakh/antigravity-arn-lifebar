@@ -9,7 +9,7 @@
     OVSX: "ovsx@1.4.0"
 
 .release-glab:
-  image: registry.gitlab.com/gitlab-org/cli:v1.120.0
+  image: registry.gitlab.com/gitlab-org/cli:v1.135.0
   stage: release
   interruptible: false
 
