@@ -6,7 +6,7 @@
 #
 #   (unset)            branch push, tag, or manual run
 #   badges             marketplace counters only
-#   full-matrix        full cross-platform suite
+#   full-matrix        full suite on Linux and Windows
 #   release-dry-run    package and print the release, publish nothing
 #   release-backfill   GitLab release of an existing $TAG from its published VSIX
 
