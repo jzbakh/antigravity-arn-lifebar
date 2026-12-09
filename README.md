@@ -51,7 +51,7 @@
   </p>
   <h3>🟢 > 50% · 🟠 50–25% · 🔴 24–1% · ⚫ 0%</h3>
   <a href="#en">
-    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="ARN-Lifebar screenshot" width="600">
+    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="ARN-Lifebar screenshot" width="457">
   </a>
 </div>
 
@@ -228,7 +228,7 @@ If you'd like to financially support the development and future updates, you can
   </p>
   <h3>🟢 > 50 % · 🟠 50-25 % · 🔴 24-1 % · ⚫ 0 %</h3>
   <a href="#fr">
-    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="Capture d'écran de ARN-Lifebar" width="600">
+    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="Capture d'écran de ARN-Lifebar" width="457">
   </a>
 
 </div>
@@ -406,7 +406,7 @@ Si vous souhaitez contribuer financièrement au développement et aux futures mi
   </p>
   <h3>🟢 > 50% · 🟠 50～25% · 🔴 24～1% · ⚫ 0%</h3>
   <a href="#cn">
-    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="ARN-Lifebar 屏幕截图" width="600">
+    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="ARN-Lifebar 屏幕截图" width="457">
   </a>
 </div>
 
@@ -583,7 +583,7 @@ ARN-Lifebar 读取 **Antigravity IDE** 中的 Google AI Plus/Pro/Ultra 配额，
   </p>
   <h3>🟢 > 50 % · 🟠 50-25 % · 🔴 24-1 % · ⚫ 0 %</h3>
   <a href="#es">
-    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="Captura de pantalla de ARN-Lifebar" width="600">
+    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="Captura de pantalla de ARN-Lifebar" width="457">
   </a>
 </div>
 
@@ -760,7 +760,7 @@ Si deseas contribuir económicamente al desarrollo y a futuras actualizaciones, 
   </p>
   <h3>🟢 > 50% · 🟠 50–25% · 🔴 24–1% · ⚫ 0%</h3>
   <a href="#ar">
-    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="لقطة شاشة لـ ARN-Lifebar" width="600">
+    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="لقطة شاشة لـ ARN-Lifebar" width="457">
   </a>
 </div>
 
@@ -937,7 +937,7 @@ Si deseas contribuir económicamente al desarrollo y a futuras actualizaciones, 
   </p>
   <h3>🟢 > 50% · 🟠 50-25% · 🔴 24-1% · ⚫ 0%</h3>
   <a href="#th">
-    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="ภาพหน้าจอของ ARN-Lifebar" width="600">
+    <img src="./media/Antigravity_ARN-Lifebar.jpg" alt="ภาพหน้าจอของ ARN-Lifebar" width="457">
   </a>
 </div>
 
