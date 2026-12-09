@@ -96,6 +96,24 @@ describe('parseQuotaSummary', () => {
         assert.equal(group.shortLabel, 'Claude & GPT');
     });
 
+    it('names the Gemini group by its own name when it lists orchestrators', () => {
+        const [group] = parseQuotaSummary(summaryOf([{
+            displayName: 'Gemini Models',
+            description: 'Models within this group: Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator (Neon), Orchestrator (Carbon), Orchestrator (Argon)',
+            buckets: [],
+        }]));
+        assert.equal(group.shortLabel, 'Gemini');
+    });
+
+    it('names the Claude and GPT group after its models once only Claude is left', () => {
+        const [group] = parseQuotaSummary(summaryOf([{
+            displayName: 'Claude and GPT models',
+            description: 'Models within this group: Claude Opus 5.5, Claude Sonnet 5.5',
+            buckets: [],
+        }]));
+        assert.equal(group.shortLabel, 'Opus & Sonnet');
+    });
+
     it('drops version numbers from model names', () => {
         const [group] = parseQuotaSummary(summaryOf([{
             displayName: 'Gemini Models',
