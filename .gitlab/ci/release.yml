@@ -6,7 +6,7 @@
   interruptible: false
   variables:
     VSCE: "@vscode/vsce@4.1.1"
-    OVSX: "ovsx@1.2.0"
+    OVSX: "ovsx@1.4.0"
 
 .release-glab:
   image: registry.gitlab.com/gitlab-org/cli:v1.120.0
