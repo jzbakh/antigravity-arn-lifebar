@@ -16,9 +16,7 @@
 [![Spyware](https://img.shields.io/badge/spyware-0%25-success.svg)](https://gitlab.com/arn_inside/antigravity-arn-lifebar/blob/main/extension.js)
 
 <p align="center">
-  <a href="#_">
-    <img src="./media/ARN-Lifebar_demo.png" alt="ARN-Lifebar video">
-  </a>
+  <video src="https://github.com/user-attachments/assets/19ff97be-9fff-4d18-ac0a-c34a5dcd7997" controls width="100%"></video>
 </p>
 </div>
 <br>

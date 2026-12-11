@@ -29,6 +29,7 @@ SECURITY.md
 # README assets — Marketplace rewrites relative paths to GitHub raw URLs,
 # so only the icon (referenced by package.json.icon) needs to be bundled.
 media/ARN-Lifebar_demo.png
+media/arn-lifebar_video.mp4
 media/Antigravity_ARN-Lifebar.jpg
 media/Bitcoin.png
 media/Ethereum.png
