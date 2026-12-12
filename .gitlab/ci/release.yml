@@ -99,7 +99,7 @@ release:gitlab:
       links:
         - name: antigravity-arn-lifebar.vsix
           url: $CI_PROJECT_URL/-/jobs/$PACKAGE_JOB_ID/artifacts/raw/antigravity-arn-lifebar.vsix
-          filepath: /antigravity-arn-lifebar.vsix
+          direct_asset_path: /antigravity-arn-lifebar.vsix
           link_type: package
         - name: Visual Studio Marketplace
           url: https://marketplace.visualstudio.com/items?itemName=jzbakh.antigravity-arn-lifebar
